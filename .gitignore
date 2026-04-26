@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.streamlit/secrets.toml
+
+# Local portfolio data — must never be committed
+data/*.db
+data/*.db-journal
+data/*.csv
+data/*.xlsx
+data/*.parquet
+!data/.gitkeep
