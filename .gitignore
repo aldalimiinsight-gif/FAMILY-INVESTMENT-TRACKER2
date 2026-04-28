@@ -1,15 +1,22 @@
-__pycache__/
-*.pyc
-.venv/
-venv/
-.env
-.DS_Store
-.streamlit/secrets.toml
+# Build output / deps
+node_modules/
+dist/
+.cache/
+.netlify/
 
-# Local portfolio data — must never be committed
-data/*.db
-data/*.db-journal
-data/*.csv
-data/*.xlsx
-data/*.parquet
-!data/.gitkeep
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
